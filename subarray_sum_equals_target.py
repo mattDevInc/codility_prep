@@ -4,6 +4,8 @@ a1 = [1, -1, 1, 1]
 t1 = 1
 a3 = [1, 2, 3, 2]
 t3 = 3
+a4 = [0, 0, 0]
+t4 = 0
 
 # the dictionary isn't just storing values. It's storing the number of ways a previous state has occurred
 # - Master Shifu
@@ -26,4 +28,4 @@ def calculate_subarray_sum (A, T) :
 
     return target_met
 
-print(calculate_subarray_sum(a, t))
+print(calculate_subarray_sum(a4, t4))

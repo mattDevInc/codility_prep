@@ -7,7 +7,7 @@ def max_subarray (A) :
         return 0
     
     dp = [0] * len(A)
-    dp[0] = A(i)
+    dp[0] = A[0]
 
     for i in range(1, len(A)) :
         dp[i] = max(A[i], A[i] + dp[i - 1])
